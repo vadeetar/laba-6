@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="user-profile">
+    <h1>{{ title }}</h1>
+
+    <div class="profile-card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+            <h2 style="margin: 0;">👤 {{ user.name }}</h2>
+            <span style="background: rgba(255,255,255,0.2); padding: 0.25rem 0.75rem; border-radius: 20px;">
+                ID: {{ user.id }}
+            </span>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 10px;">
+            <p style="margin-bottom: 1rem;"><strong>Email:</strong> {{ user.email }}</p>
+            <p style="margin-bottom: 1rem;"><strong>Возраст:</strong> {{ user.age }}</p>
+            <p style="margin-bottom: 1rem;"><strong>Город:</strong> {{ user.city }}</p>
+            <p><strong>Статус:</strong> <span style="background: rgba(46, 204, 113, 0.2); padding: 0.25rem 0.75rem; border-radius: 20px;">Активен</span></p>
+        </div>
+
+        <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="{{ url_for('show_users') }}" class="btn btn-primary">← К списку пользователей</a>
+            <a href="{{ url_for('index') }}" class="btn btn-secondary">🏠 На главную</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

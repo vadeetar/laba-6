@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card">
+    <h1>{{ title }}</h1>
+    <p>Добро пожаловать в лабораторную работу по веб-программированию на Python!</p>
+
+    <div class="features-grid">
+        <div class="feature-card">
+            <h3>🐍 Python Flask</h3>
+            <p>Легковесный веб-фреймворк</p>
+        </div>
+        <div class="feature-card">
+            <h3>📝 Jinja2</h3>
+            <p>Мощный шаблонизатор</p>
+        </div>
+        <div class="feature-card">
+            <h3>🔧 REST API</h3>
+            <p>Современные API эндпоинты</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Статистика</h2>
+        <p>В системе зарегистрировано: <strong>{{ users_count }}</strong> пользователей</p>
+    </div>
+
+    <div style="text-align: center; margin-top: 2rem;">
+        <a href="{{ url_for('show_users') }}" class="btn btn-primary">👥 Просмотреть пользователей</a>
+        <a href="{{ url_for('add_user') }}" class="btn btn-success">➕ Добавить пользователя</a>
+        <a href="{{ url_for('about') }}" class="btn btn-secondary">📖 О проекте</a>
+    </div>
+</div>
+{% endblock %}

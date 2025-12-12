@@ -1,0 +1,102 @@
+{% extends "bootstrap_base.html" %}
+
+{% block content %}
+<!-- Герой секция -->
+<section class="hero-section text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-4">Демонстрация Bootstrap 5</h1>
+        <p class="lead mb-4">Интеграция Bootstrap с Flask приложением</p>
+        <a href="#features" class="btn btn-light btn-lg">
+            <i class="bi bi-arrow-down-circle"></i> Узнать больше
+        </a>
+    </div>
+</section>
+
+<!-- Особенности -->
+<section id="features" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Преимущества Bootstrap</h2>
+
+        <div class="row g-4">
+            {% for feature in features %}
+            <div class="col-md-3">
+                <div class="card feature-card h-100">
+                    <div class="card-body text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-check-circle text-white fs-4"></i>
+                        </div>
+                        <h5 class="card-title">{{ feature }}</h5>
+                        <p class="card-text">Bootstrap упрощает создание адаптивных интерфейсов.</p>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Компоненты -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">Примеры компонентов</h2>
+
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <h5 class="mb-0">Кнопки Bootstrap</h5>
+                    </div>
+                    <div class="card-body">
+                        <button class="btn btn-primary me-2">Primary</button>
+                        <button class="btn btn-secondary me-2">Secondary</button>
+                        <button class="btn btn-success me-2">Success</button>
+                        <button class="btn btn-danger me-2">Danger</button>
+                        <button class="btn btn-warning me-2">Warning</button>
+                        <button class="btn btn-info me-2">Info</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0">Алерты</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="alert alert-primary" role="alert">
+                            Primary alert — check it out!
+                        </div>
+                        <div class="alert alert-success" role="alert">
+                            Success alert — хорошо выполнено!
+                        </div>
+                        <div class="alert alert-danger" role="alert">
+                            Danger alert — что-то пошло не так!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Прогресс бары -->
+        <div class="card mt-4">
+            <div class="card-header">
+                <h5 class="mb-0">Прогресс бары</h5>
+            </div>
+            <div class="card-body">
+                <p>Загрузка системы</p>
+                <div class="progress mb-3">
+                    <div class="progress-bar" role="progressbar" style="width: 75%">75%</div>
+                </div>
+                <p>Выполнение лабораторной</p>
+                <div class="progress mb-3">
+                    <div class="progress-bar bg-success" role="progressbar" style="width: 90%">90%</div>
+                </div>
+                <p>Изучение Bootstrap</p>
+                <div class="progress">
+                    <div class="progress-bar bg-info" role="progressbar" style="width: 60%">60%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

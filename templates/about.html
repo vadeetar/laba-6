@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card">
+    <h1>{{ title }}</h1>
+
+    <div class="card">
+        <h2>Лабораторная работа №6</h2>
+        <p><strong>Дисциплина:</strong> Методы и технологии программирования (часть 1)</p>
+        <p><strong>Тема:</strong> Веб-программирование на Python</p>
+    </div>
+
+    <div class="card">
+        <h3>Цель работы:</h3>
+        <p>Изучить основы веб-программирования: Flask и FastAPI, REST API, шаблоны Jinja2.</p>
+    </div>
+
+    <div class="card">
+        <h3>Задачи:</h3>
+        <ul style="list-style-type: none; padding-left: 0;">
+            <li style="padding: 0.5rem 0; border-bottom: 1px solid #eee;">✅ Flask "Hello World" приложение</li>
+            <li style="padding: 0.5rem 0; border-bottom: 1px solid #eee;">✅ Обработка GET/POST запросов</li>
+            <li style="padding: 0.5rem 0; border-bottom: 1px solid #eee;">✅ Шаблоны Jinja2</li>
+            <li style="padding: 0.5rem 0; border-bottom: 1px solid #eee;">✅ Статические страницы + CSS</li>
+            <li style="padding: 0.5rem 0; border-bottom: 1px solid #eee;">✅ Создание REST API</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Технологии:</h3>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h4>Python 3.13.2</h4>
+                <p>Язык программирования</p>
+            </div>
+            <div class="feature-card">
+                <h4>Flask 3.1.0</h4>
+                <p>Веб-фреймворк</p>
+            </div>
+            <div class="feature-card">
+                <h4>HTML5 / CSS3</h4>
+                <p>Фронтенд технологии</p>
+            </div>
+            <div class="feature-card">
+                <h4>Jinja2</h4>
+                <p>Шаблонизатор</p>
+            </div>
+        </div>
+    </div>
+
+    <div style="margin-top: 2rem;">
+        <a href="{{ url_for('index') }}" class="btn btn-primary">🏠 На главную</a>
+        <a href="{{ url_for('show_users') }}" class="btn btn-success">👥 К пользователям</a>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }} - Лабораторная работа 6</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="{{ url_for('index') }}" class="logo">🚀 Лабораторная 6</a>
+            <ul class="nav-links">
+                <li><a href="{{ url_for('index') }}">Главная</a></li>
+                <li><a href="/">О проекте</a></li>
+                <li><a href="{{ url_for('show_users') }}">Пользователи</a></li>
+                <li><a href="{{ url_for('add_user') }}">Добавить</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container main-content">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© {{ current_year }} Лабораторная работа №6. Веб-программирование на Python.</p>
+        </div>
+    </footer>
+</body>
+</html>
